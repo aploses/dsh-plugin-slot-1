@@ -1,0 +1,60 @@
+{
+  "name": "local-vocab-study",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "description": "今日词汇 · dsh-go 原生版（MVP）：输入框上方状态条 + 今日词卡面板，进度落在本机。",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "今日词汇",
+      "en": "Vocabulary"
+    },
+    "icon": "book",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "today-strip",
+          "icon": "book",
+          "text": "今日词汇",
+          "panel": "today"
+        }
+      ],
+      "panels": [
+        {
+          "id": "today",
+          "title": {
+            "zh": "今日词汇",
+            "en": "Today"
+          },
+          "icon": "book",
+          "placement": [
+            "session.tab",
+            "features"
+          ]
+        },
+        {
+          "id": "progress",
+          "title": {
+            "zh": "进度",
+            "en": "Progress"
+          },
+          "icon": "chart",
+          "placement": [
+            "session.tab",
+            "features"
+          ]
+        }
+      ]
+    }
+  }
+}
